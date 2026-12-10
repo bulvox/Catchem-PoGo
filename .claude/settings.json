@@ -1,0 +1,46 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(**/*password*)",
+      "Read(**/*Password*)",
+      "Read(**/*PASSWORD*)",
+      "Read(**/*passwd*)",
+      "Read(**/*.kdbx)",
+      "Read(**/.netrc)",
+      "Read(**/.pgpass)",
+      "Read(**/.htpasswd)",
+      "Read(//etc/shadow)",
+      "Read(//etc/gshadow)",
+      "Edit(**/*password*)",
+      "Edit(**/*Password*)",
+      "Edit(**/*PASSWORD*)",
+      "Edit(**/*passwd*)",
+      "Edit(**/*.kdbx)",
+      "Edit(**/.netrc)",
+      "Edit(**/.pgpass)",
+      "Edit(**/.htpasswd)",
+
+      "Bash(scp *)",
+      "Bash(sftp *)",
+      "Bash(ftp *)",
+      "Bash(rsync *)",
+      "Bash(rclone *)",
+      "Bash(curl -T *)",
+      "Bash(curl * -T *)",
+      "Bash(curl --upload-file *)",
+      "Bash(curl * --upload-file *)",
+      "Bash(curl -F *)",
+      "Bash(curl * -F *)",
+      "Bash(curl --form *)",
+      "Bash(curl * --form *)",
+      "Bash(curl * --data-binary @*)",
+      "Bash(wget * --post-file*)",
+      "Bash(aws s3 cp *)",
+      "Bash(aws s3 sync *)",
+      "Bash(gsutil cp *)",
+      "Bash(gsutil rsync *)",
+      "Bash(gcloud storage cp *)",
+      "Bash(az storage blob upload *)"
+    ]
+  }
+}
